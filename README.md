@@ -1,4 +1,4 @@
-# Camera Detection System
+# FVAcam (Camera Detection System)
 
 **Интеллектуальная система обнаружения объектов в видеопотоках**
 
